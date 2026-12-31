@@ -1,0 +1,56 @@
+FONTLOG for Ezhuthu
+===================
+
+Ezhuthu is a Tamil text typeface for setting books. It is a modified version
+of Noto Serif Tamil and is released under the SIL Open Font License 1.1
+(see OFL.txt).
+
+Version 1.000 (31 December 2026)
+  First stable release. The designs are those of 0.340.
+  - Ezhuthu Wide: the pulli, the anusvara and the vowel sign ii are placed
+    over the widened letters as in Noto; they sat up to 0.06 em too far left.
+    Kerning between Tamil letters and quotation marks or dashes is widened
+    with the letters.
+  - OpenType (CFF) italics record their slant and underline
+  - manufacturer and vendor address in the fonts name this project instead
+    of Noto's; the designer credit is unchanged
+
+Version 0.400 (31 December 2026), withdrawn
+  - trial of pen-like strokes (flat-nib expansion of a light cut) and round
+    stroke endings; not kept. The code remains in build.py, switched off.
+    The fonts stayed at version 0.340.
+
+Version 0.340 (31 December 2026)
+  - two families: Ezhuthu (the 0.320 design) and Ezhuthu Wide (the 0.330 design)
+
+Version 0.330 (31 December 2026)
+  - wider Tamil letters again, as in 0.310: width 100, stretch 6% (4% bold),
+    Bold at weight 665
+
+Version 0.320 (31 December 2026)
+  - back to the 0.200 design: no Tamil stretch, width 94, Bold at weight 700
+
+Version 0.310 (31 December 2026)
+  - Tamil stretch reduced to 6% (4% in the bold styles) to save line length;
+    Bold cut at weight 665
+
+Version 0.300 (31 December 2026)
+  - Tamil glyphs stretched horizontally by 12% (8% in the bold styles), with
+    their positioning data, to give wider letters and more stroke contrast
+  - cut at full width (100) instead of 94; Bold cut at weight 640 instead of 700
+
+Version 0.200 (31 December 2026)
+  Based on Noto Serif Tamil 2.004 (upright) and 2.003 (italic), variable
+  fonts from https://github.com/google/fonts/tree/main/ofl/notoseriftamil
+  Changes from the upstream fonts:
+  - four static styles cut from the variable fonts at width 94;
+    Regular and Italic at weight 430, Bold and Bold Italic at weight 700
+  - overlapping contours merged
+  - line box reduced from 1069 / -492 to 930 / -480
+  - family renamed to Ezhuthu; Noto trademark line removed
+  - OpenType (CFF) and WOFF2 versions added
+  No letter shape was redrawn and no OpenType feature was edited.
+
+Acknowledgements
+  Noto Serif Tamil: The Noto Project Authors. Designed by Indian Type
+  Foundry, Tom Grace and the Monotype Design Team.
